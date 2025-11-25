@@ -1,0 +1,80 @@
+{
+  "tasks": [
+    {
+      "id": "asana_create_tracking_task",
+      "app": "Asana",
+      "task": "Create a high priority task called 'Capture Demo' in My Tasks and open its detail pane.",
+      "start_url": "https://app.asana.com/0/<your_real_project_id>/list",
+      "user_data_dir": "chrome_user_data_asana",
+      "max_steps": 12,
+      "headless": false,
+      "app_context": {
+        "slug": "asana",
+        "name": "Asana",
+        "description": "Collaborative work manager with spreadsheet-style task lists.",
+        "hints": [
+          "Use inline task composer: click 'Add task' then edit the name field.",
+          "Open the right detail pane after creating a task to capture non-URL states."
+        ],
+        "selectors": {
+          "add_task_button": "text=Add task",
+          "task_name": "div[contenteditable='true']"
+        },
+        "extra_instructions": [
+          "Confirm the new task name is visible before finishing."
+        ]
+      }
+    },
+    {
+      "id": "asana_filter_board",
+      "app": "Asana",
+      "task": "Navigate to a project board, open the filter panel, and filter tasks assigned to you.",
+      "start_url": "https://app.asana.com/0/<your_real_project_id>/board",
+      "user_data_dir": "chrome_user_data_asana",
+      "max_steps": 10,
+      "headless": false,
+      "app_context": {
+        "slug": "asana",
+        "name": "Asana",
+        "description": "Project board with swimlanes and filters.",
+        "hints": [
+          "Use the Filter toolbar button before selecting assignees.",
+          "Filters open in a floating panel with checkboxes — capture the open panel state."
+        ],
+        "selectors": {
+          "filter_button": "[aria-label='Filter']",
+          "assignee_filter": "text=Assignee"
+        },
+        "extra_instructions": [
+          "If the board list is empty, click a project in the left rail first."
+        ]
+      }
+    },
+    {
+      "id": "notion_database_filter",
+      "app": "Notion",
+      "task": "Open the tasks database page and add a filter that only shows items tagged 'In progress'.",
+      "start_url": "https://www.notion.so/<yourworkspace>/<database-page-id>",
+      "user_data_dir": "chrome_user_data",
+      "max_steps": 12,
+      "headless": false,
+      "app_context": {
+        "slug": "notion",
+        "name": "Notion",
+        "description": "Document + database workspace.",
+        "hints": [
+          "Database filter controls live in the 'Filter' dropdown above the table.",
+          "Inline database cells are contenteditable divs; click first, then type."
+        ],
+        "selectors": {
+          "filter_dropdown": "text=Filter",
+          "add_filter_button": "text=Add filter"
+        },
+        "extra_instructions": [
+          "Open the filter builder modal fully and capture the state where the condition is configured.",
+          "Confirm the filter pill is visible before finishing."
+        ]
+      }
+    }
+  ]
+}

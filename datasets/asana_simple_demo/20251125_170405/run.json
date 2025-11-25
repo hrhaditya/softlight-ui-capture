@@ -1,0 +1,39 @@
+{
+  "task_id": "asana_simple_demo",
+  "task": "Navigate to My Tasks, click a task to open the detail pane",
+  "start_url": "https://app.asana.com/0/home",
+  "steps": [
+    {
+      "action_type": "click",
+      "selector": "[aria-label=\"My tasks\"]",
+      "reason": "to navigate to My Tasks section"
+    },
+    {
+      "action_type": "click",
+      "selector": "text=\"Recently assigned\"",
+      "reason": "to open a task in the detail pane"
+    },
+    {
+      "action_type": "click",
+      "selector": "text=\"Capture Demo\"",
+      "reason": "to open the detail pane for the selected task"
+    },
+    {
+      "action_type": "click",
+      "selector": "text=\"Recently assigned\"",
+      "reason": "to open a task in the detail pane"
+    },
+    {
+      "action_type": "click",
+      "selector": "text=\"Capture Demo\"",
+      "reason": "to open the detail pane for the selected task"
+    },
+    {
+      "action_type": "click",
+      "selector": "text=\"Recently assigned\"",
+      "reason": "to open a task in the detail pane"
+    }
+  ],
+  "dataset_dir": "datasets\\asana_simple_demo\\20251125_170405",
+  "finished": true
+}

@@ -1,0 +1,24 @@
+{
+    "tasks": [
+      {
+        "id": "asana_simple_demo",
+        "app": "Asana",
+        "task": "Navigate to My Tasks, click a task to open the detail pane",
+        "start_url": "https://app.asana.com/0/home",
+        "user_data_dir": "chrome_user_data_asana",
+        "max_steps": 6,
+        "headless": false,
+        "slow_mo": 500,
+        "app_context": {
+          "slug": "asana",
+          "name": "Asana",
+          "hints": [
+            "Click 'My tasks' in the left sidebar",
+            "Click any task name to open the detail pane",
+            "The detail pane is a non-URL state; same URL, different UI"
+          ]
+        }
+      }
+    ]
+  }
+  

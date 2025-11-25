@@ -1,0 +1,16 @@
+# Environment & cache
+.venv/
+__pycache__/
+*.pyc
+
+# Browser sessions / cookies
+chrome_user_data*/
+*cookies*.json
+
+# Secrets
+.env
+
+# Editor & system junk
+.vscode/
+.DS_Store
+Thumbs.db
